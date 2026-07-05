@@ -1,0 +1,2 @@
+# Exclude .cmd files from GitHub language statistics
+*.cmd linguist-vendored
