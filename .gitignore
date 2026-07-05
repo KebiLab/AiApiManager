@@ -1,0 +1,19 @@
+# API keys and sensitive data
+store.json
+api_keys.json
+*.log
+*.tmp
+
+# PowerShell
+*.ps1xml
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
